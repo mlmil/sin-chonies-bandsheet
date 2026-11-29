@@ -1,10 +1,7 @@
 {
-  "updated": "November 28, 2026 @ 02:01 PM",
-  "this_week": [
-    "SAT 11-28-26 \u2014 TBA"
-  ],
+  "updated": "November 29, 2026 @ 07:10 AM",
+  "this_week": [],
   "booked_gigs": [
-    "SAT 11-28-26 \u2014 TBA",
     "SAT 12-26-26 @9PM \u2014 The Shores, Oxnard",
     "SAT 2-20-27 @8PM \u2014 Azars, Newbury Park"
   ],
@@ -113,7 +110,5 @@
     "- FRI November 26",
     "- SAT November 27"
   ],
-  "cross_band_conflicts": [
-    "SAT 11-28-2026 \u2014 Neon Blonde: Leashless"
-  ]
+  "cross_band_conflicts": []
 }
